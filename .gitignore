@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Model dosyaları (opsiyonel - eğer git'e eklemek istemiyorsanız)
+# *.pkl
+
+# CSV veri dosyası (opsiyonel - eğer git'e eklemek istemiyorsanız)
+# yazilimci_anket_verisi.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+venv/
+env/
+ENV/
+
+
+
